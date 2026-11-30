@@ -1,6 +1,5 @@
 using UnityEngine;
 using System.Collections.Generic;
-using System.Collections;
 
 [System.Serializable]
 public class InformationClass
@@ -40,4 +39,15 @@ public class InformationClass
     public string Entidad;
     public string NumeroCuenta;
     public string CertificadoCuenta;
+
+    public Novedad novedad = Novedad.Ninguna;
+
+
+    public enum Novedad
+    {
+        Ninguna,
+        Cambiodeficha,
+        Esnuevo
+    }
+
 }

@@ -1,60 +1,47 @@
-using System.IO;
+using System.Collections;
+using System.Collections.Generic;
 using System.Data;
-using System.Text;
 using UnityEngine;
-using ExcelDataReader;
 
-public class ExcelReader : MonoBehaviour
+public class Organizer : MonoBehaviour
 {
-    public Organizer Organizer;
-    public string ruta = "C:\\Users\\PERSONAL\\AplicativoBienestar\\Assets\\Templates\\Inscripción I Convocatoria Apoyos de sostenimiento 2026 (respuestas)[plantilla].xlsx";
+    [SerializeField] Dictionary<string, InformationClass> InformationDictionary;
 
     void Start()
     {
-        Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
-
-
-        if (!File.Exists(ruta))
-        {
-            Debug.LogError("No se encontró el archivo en: " + ruta);
-            return;
-        }
+        InformationDictionary = new Dictionary<string, InformationClass>();
     }
 
-    [ContextMenu ("ReadLine1")]
-    void LeerArchivoExcel()
+    void Update()
     {
-        using (FileStream stream = File.Open(ruta, FileMode.Open, FileAccess.Read, FileShare.ReadWrite))
+        
+    }
+
+    public void AddInformation(string IdNum, InformationClass Content)
+    {
+        if (!InformationDictionary.ContainsKey(IdNum))
         {
-            using (IExcelDataReader reader = ExcelReaderFactory.CreateReader(stream))
-            {
-                DataSet resultado = reader.AsDataSet(new ExcelDataSetConfiguration()
-                {
-                    ConfigureDataTable = (_) => new ExcelDataTableConfiguration()
-                    {
-                        UseHeaderRow = true
-                    }
-                });
-
-                DataTable tabla = resultado.Tables[0];
-
-                Debug.Log($"Pestaña: {tabla.TableName} | Total filas: {tabla.Rows.Count}");
-
-
-                if (tabla.Rows.Count > 0)
-                {
-
-                    for (int i = 0; i < tabla.Rows.Count; i++)
-                    {
-                        Organizer.AddInformation(tabla.Rows[i][3].ToString(), CreateIC(tabla,i));
-
-                    }
-                }
-            }
+            InformationDictionary.Add(IdNum, Content);
+        }
+        else
+        {
+            Debug.LogError("Los datos ya estan digitados");
         }
     }
 
-    public InformationClass CreateIC(DataTable Tabla,int ActualRow)
+    public InformationClass ProvideInformation(string IdNum)
+    {
+        if (InformationDictionary.ContainsKey(IdNum))
+        {
+            return InformationDictionary[IdNum];
+        }
+        else
+        {
+            return null;
+        }
+    }
+
+    public InformationClass CreateIC(DataTable Tabla, int ActualRow)
     {
         InformationClass Content = new InformationClass();
 
