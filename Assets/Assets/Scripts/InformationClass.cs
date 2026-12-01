@@ -27,7 +27,7 @@ public class InformationClass
     public string CertificadoVDCA;
     public string PutajeSisben;
     public string CertificadoPoblacionCampesino;
-    public string CertificadoNARPROM;
+    public string CertificadoComunidades;
     public string CertificadoDiscapacidad;
     public string CertificadoMadreoPadre;
     public string CertificadoEmbarazo;
@@ -41,6 +41,8 @@ public class InformationClass
     public string CertificadoCuenta;
 
     public Novedad novedad = Novedad.Ninguna;
+
+    public bool Exportar;
 
 
     public enum Novedad

@@ -6,10 +6,12 @@ using UnityEngine;
 public class Organizer : MonoBehaviour
 {
     [SerializeField] Dictionary<string, InformationClass> InformationDictionary;
+    [SerializeField] Dictionary<string, CheckListClass> CheckListDictionary;
 
     void Start()
     {
         InformationDictionary = new Dictionary<string, InformationClass>();
+        CheckListDictionary = new Dictionary<string, CheckListClass>();
     }
 
     void Update()
@@ -22,6 +24,7 @@ public class Organizer : MonoBehaviour
         if (!InformationDictionary.ContainsKey(IdNum))
         {
             InformationDictionary.Add(IdNum, Content);
+            AddCheckLists(IdNum, Content);
         }
         else
         {
@@ -29,11 +32,97 @@ public class Organizer : MonoBehaviour
         }
     }
 
+    public void AddCheckLists(string IdNum, InformationClass Content)
+    {
+        CheckListClass clase = new CheckListClass();
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoDiscapacidad))
+        {
+            clase.Discapacidad.Entregado = true;
+            clase.Discapacidad.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoComunidades))
+        {
+            clase.Comunidades.Entregado = true;
+            clase.Comunidades.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoPoblacionCampesino))
+        {
+            clase.Campesino.Entregado = true;
+            clase.Campesino.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoMadreoPadre))
+        {
+            clase.MadrePadre.Entregado = true;
+            clase.MadrePadre.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoVDCA))
+        {
+            clase.ConflictoArmado.Entregado = true;
+            clase.ConflictoArmado.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.CertificadoEmbarazo))
+        {
+            clase.Embarazo.Entregado = true;
+            clase.Embarazo.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.VIctimaDeViolecia))
+        {
+            clase.Violecia.Entregado = true;
+            clase.Violecia.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.PutajeSisben))
+        {
+            clase.SisbenA.Entregado = true;
+            clase.SisbenA.Status = Status.SinRevisar;
+            clase.SisbenB.Entregado = true;
+            clase.SisbenB.Status = Status.SinRevisar;
+        }
+
+        if (!string.IsNullOrWhiteSpace(Content.Desplazamiento))
+        {
+            clase.Desplazamiento.Entregado = true;
+            clase.Desplazamiento.Status = Status.SinRevisar;
+        }
+
+        if (Content.Vocero == "SI" || Content.Vocero == "Si" || Content.Vocero == "si")
+        {
+            clase.Representante.Entregado = true;
+            clase.Representante.Status = Status.SinRevisar;
+        }
+        if (Content.AprendizSemillero == "SI" || Content.AprendizSemillero == "Si" || Content.AprendizSemillero == "si")
+        {
+            clase.Semillero.Entregado = true;
+            clase.Semillero.Status = Status.SinRevisar;
+        }
+
+        CheckListDictionary.Add(IdNum,clase);
+    }
+
     public InformationClass ProvideInformation(string IdNum)
     {
         if (InformationDictionary.ContainsKey(IdNum))
         {
             return InformationDictionary[IdNum];
+        }
+        else
+        {
+            return null;
+        }
+    }
+
+    public CheckListClass ProvideCheckList(string IdNum)
+    {
+        if (CheckListDictionary.ContainsKey(IdNum))
+        {
+            return CheckListDictionary[IdNum];
         }
         else
         {
@@ -68,7 +157,7 @@ public class Organizer : MonoBehaviour
         Content.CertificadoVDCA = Tabla.Rows[ActualRow][21].ToString();
         Content.PutajeSisben = Tabla.Rows[ActualRow][22].ToString();
         Content.CertificadoPoblacionCampesino = Tabla.Rows[ActualRow][23].ToString();
-        Content.CertificadoNARPROM = Tabla.Rows[ActualRow][24].ToString();
+        Content.CertificadoComunidades = Tabla.Rows[ActualRow][24].ToString();
         Content.CertificadoDiscapacidad = Tabla.Rows[ActualRow][25].ToString();
         Content.CertificadoMadreoPadre = Tabla.Rows[ActualRow][26].ToString();
         Content.CertificadoEmbarazo = Tabla.Rows[ActualRow][27].ToString();

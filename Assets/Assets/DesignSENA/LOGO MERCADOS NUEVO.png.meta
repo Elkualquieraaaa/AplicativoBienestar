@@ -1,0 +1,2836 @@
+fileFormatVersion: 2
+guid: 962a957d766b8f44fb9a5126dc84c8b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1592042914211418156
+    second: LOGO MERCADOS NUEVO_0
+  - first:
+      213: -5769351837983546814
+    second: LOGO MERCADOS NUEVO_1
+  - first:
+      213: -4868204856001651219
+    second: LOGO MERCADOS NUEVO_2
+  - first:
+      213: -2295569196744531445
+    second: LOGO MERCADOS NUEVO_3
+  - first:
+      213: 4406831067925367117
+    second: LOGO MERCADOS NUEVO_4
+  - first:
+      213: 9160863423933002772
+    second: LOGO MERCADOS NUEVO_5
+  - first:
+      213: -4500543867027985455
+    second: LOGO MERCADOS NUEVO_6
+  - first:
+      213: 4567253873561168809
+    second: LOGO MERCADOS NUEVO_7
+  - first:
+      213: 3824627462820108501
+    second: LOGO MERCADOS NUEVO_8
+  - first:
+      213: 3329181749720218714
+    second: LOGO MERCADOS NUEVO_9
+  - first:
+      213: -7996977234729142349
+    second: LOGO MERCADOS NUEVO_10
+  - first:
+      213: 5849306718248159189
+    second: LOGO MERCADOS NUEVO_11
+  - first:
+      213: -8264701558336045172
+    second: LOGO MERCADOS NUEVO_12
+  - first:
+      213: -6696833153229199359
+    second: LOGO MERCADOS NUEVO_13
+  - first:
+      213: 4509311812952294238
+    second: LOGO MERCADOS NUEVO_14
+  - first:
+      213: -7877686684641386916
+    second: LOGO MERCADOS NUEVO_15
+  - first:
+      213: -3686648487627610552
+    second: LOGO MERCADOS NUEVO_16
+  - first:
+      213: -2042284344558239103
+    second: LOGO MERCADOS NUEVO_17
+  - first:
+      213: 6167554511266482287
+    second: LOGO MERCADOS NUEVO_18
+  - first:
+      213: 2296650402300906920
+    second: LOGO MERCADOS NUEVO_19
+  - first:
+      213: -3695248776614601847
+    second: LOGO MERCADOS NUEVO_20
+  - first:
+      213: 94856601578249414
+    second: LOGO MERCADOS NUEVO_21
+  - first:
+      213: -8888621513171342845
+    second: LOGO MERCADOS NUEVO_22
+  - first:
+      213: 3141639834956238670
+    second: LOGO MERCADOS NUEVO_23
+  - first:
+      213: -3468870727251413159
+    second: LOGO MERCADOS NUEVO_24
+  - first:
+      213: -8141214644963753529
+    second: LOGO MERCADOS NUEVO_25
+  - first:
+      213: 9174328181690120074
+    second: LOGO MERCADOS NUEVO_26
+  - first:
+      213: 6552299909789183076
+    second: LOGO MERCADOS NUEVO_27
+  - first:
+      213: -7612764197498917607
+    second: LOGO MERCADOS NUEVO_28
+  - first:
+      213: 7912480603159843940
+    second: LOGO MERCADOS NUEVO_29
+  - first:
+      213: -2046365784671997434
+    second: LOGO MERCADOS NUEVO_30
+  - first:
+      213: 5094595023808006631
+    second: LOGO MERCADOS NUEVO_31
+  - first:
+      213: 3529179152074320728
+    second: LOGO MERCADOS NUEVO_32
+  - first:
+      213: -6773267888352718520
+    second: LOGO MERCADOS NUEVO_33
+  - first:
+      213: -2100506619471701611
+    second: LOGO MERCADOS NUEVO_34
+  - first:
+      213: 3807224133221428959
+    second: LOGO MERCADOS NUEVO_35
+  - first:
+      213: 455191822820212903
+    second: LOGO MERCADOS NUEVO_36
+  - first:
+      213: 1788612690128715350
+    second: LOGO MERCADOS NUEVO_37
+  - first:
+      213: -6909208500849150814
+    second: LOGO MERCADOS NUEVO_38
+  - first:
+      213: -3368810167778928093
+    second: LOGO MERCADOS NUEVO_39
+  - first:
+      213: 3799664414116828706
+    second: LOGO MERCADOS NUEVO_40
+  - first:
+      213: -5206877807127757399
+    second: LOGO MERCADOS NUEVO_41
+  - first:
+      213: 5613518536585759959
+    second: LOGO MERCADOS NUEVO_42
+  - first:
+      213: -4880492738488957914
+    second: LOGO MERCADOS NUEVO_43
+  - first:
+      213: -2966029849628362082
+    second: LOGO MERCADOS NUEVO_44
+  - first:
+      213: 3170187351725538560
+    second: LOGO MERCADOS NUEVO_45
+  - first:
+      213: 7012554904276784126
+    second: LOGO MERCADOS NUEVO_46
+  - first:
+      213: -538793887137826570
+    second: LOGO MERCADOS NUEVO_47
+  - first:
+      213: -5072621070607989999
+    second: LOGO MERCADOS NUEVO_48
+  - first:
+      213: 2776386475620505434
+    second: LOGO MERCADOS NUEVO_49
+  - first:
+      213: -3252789105901345814
+    second: LOGO MERCADOS NUEVO_50
+  - first:
+      213: -8350388452188709248
+    second: LOGO MERCADOS NUEVO_51
+  - first:
+      213: -1044525486839909083
+    second: LOGO MERCADOS NUEVO_52
+  - first:
+      213: -7223297134742704557
+    second: LOGO MERCADOS NUEVO_53
+  - first:
+      213: -5890893704208542608
+    second: LOGO MERCADOS NUEVO_54
+  - first:
+      213: -7714035891390662142
+    second: LOGO MERCADOS NUEVO_55
+  - first:
+      213: -3520116052986115564
+    second: LOGO MERCADOS NUEVO_56
+  - first:
+      213: -3204325691488913996
+    second: LOGO MERCADOS NUEVO_57
+  - first:
+      213: -1612627563553060206
+    second: LOGO MERCADOS NUEVO_58
+  - first:
+      213: -5478821884820797373
+    second: LOGO MERCADOS NUEVO_59
+  - first:
+      213: 6398362899572301520
+    second: LOGO MERCADOS NUEVO_60
+  - first:
+      213: -1557649873202474899
+    second: LOGO MERCADOS NUEVO_61
+  - first:
+      213: -8363426862162311678
+    second: LOGO MERCADOS NUEVO_62
+  - first:
+      213: -3415797363362138719
+    second: LOGO MERCADOS NUEVO_63
+  - first:
+      213: -2691376141799874565
+    second: LOGO MERCADOS NUEVO_64
+  - first:
+      213: -8845591714515133853
+    second: LOGO MERCADOS NUEVO_65
+  - first:
+      213: 480935578558237887
+    second: LOGO MERCADOS NUEVO_66
+  - first:
+      213: 3371329313216792469
+    second: LOGO MERCADOS NUEVO_67
+  - first:
+      213: 8831826596079247734
+    second: LOGO MERCADOS NUEVO_68
+  - first:
+      213: 3070860753579507295
+    second: LOGO MERCADOS NUEVO_69
+  - first:
+      213: -2731575915650672709
+    second: LOGO MERCADOS NUEVO_70
+  - first:
+      213: 542669996390063453
+    second: LOGO MERCADOS NUEVO_71
+  - first:
+      213: 576937504698830148
+    second: LOGO MERCADOS NUEVO_72
+  - first:
+      213: -3331532084888223856
+    second: LOGO MERCADOS NUEVO_73
+  - first:
+      213: -2432037483451911975
+    second: LOGO MERCADOS NUEVO_74
+  - first:
+      213: 3917347756110594276
+    second: LOGO MERCADOS NUEVO_75
+  - first:
+      213: -5309989732751877460
+    second: LOGO MERCADOS NUEVO_76
+  - first:
+      213: 1642377995772981813
+    second: LOGO MERCADOS NUEVO_77
+  - first:
+      213: -5766670333236270223
+    second: LOGO MERCADOS NUEVO_78
+  - first:
+      213: -2321938570750775804
+    second: LOGO MERCADOS NUEVO_79
+  - first:
+      213: -3683536890923628591
+    second: LOGO MERCADOS NUEVO_80
+  - first:
+      213: 5527439007973574795
+    second: LOGO MERCADOS NUEVO_81
+  - first:
+      213: 8319277334032793899
+    second: LOGO MERCADOS NUEVO_82
+  - first:
+      213: -2165344722821911132
+    second: LOGO MERCADOS NUEVO_83
+  - first:
+      213: -8624348331956992895
+    second: LOGO MERCADOS NUEVO_84
+  - first:
+      213: 2089839362427042297
+    second: LOGO MERCADOS NUEVO_85
+  - first:
+      213: 7973102160425018507
+    second: LOGO MERCADOS NUEVO_86
+  - first:
+      213: -3449817298422751120
+    second: LOGO MERCADOS NUEVO_87
+  - first:
+      213: -3880533599228957458
+    second: LOGO MERCADOS NUEVO_88
+  - first:
+      213: 1110870350117917378
+    second: LOGO MERCADOS NUEVO_89
+  - first:
+      213: -1077059201354383755
+    second: LOGO MERCADOS NUEVO_90
+  - first:
+      213: -1417753454595331306
+    second: LOGO MERCADOS NUEVO_91
+  - first:
+      213: 6503320389829505474
+    second: LOGO MERCADOS NUEVO_92
+  - first:
+      213: 2203604390081686974
+    second: LOGO MERCADOS NUEVO_93
+  - first:
+      213: -2105360403614842409
+    second: LOGO MERCADOS NUEVO_94
+  - first:
+      213: -8730138548157203546
+    second: LOGO MERCADOS NUEVO_95
+  - first:
+      213: -1634411443206548970
+    second: LOGO MERCADOS NUEVO_96
+  - first:
+      213: -336232494387953294
+    second: LOGO MERCADOS NUEVO_97
+  - first:
+      213: -117795268814595820
+    second: LOGO MERCADOS NUEVO_98
+  - first:
+      213: -7403445779294691467
+    second: LOGO MERCADOS NUEVO_99
+  - first:
+      213: 5248601487269862133
+    second: LOGO MERCADOS NUEVO_100
+  - first:
+      213: -5791693741004670277
+    second: LOGO MERCADOS NUEVO_101
+  - first:
+      213: 3318831716929331441
+    second: LOGO MERCADOS NUEVO_102
+  - first:
+      213: 1182880413022362711
+    second: LOGO MERCADOS NUEVO_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_0
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1327
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20dfb07892181610800000000000000
+      internalID: 1592042914211418156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_1
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1006
+        width: 8
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426eb812152fefa0800000000000000
+      internalID: -5769351837983546814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_2
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1323
+        width: 71
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded9030f979a07cb0800000000000000
+      internalID: -4868204856001651219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_3
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 1323
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02a6be5aff7420e0800000000000000
+      internalID: -2295569196744531445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_4
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1323
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49c8d40285382d30800000000000000
+      internalID: 4406831067925367117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_5
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1323
+        width: 72
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414356b6fbce12f70800000000000000
+      internalID: 9160863423933002772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_6
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 1323
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbebb5a23bda81c0800000000000000
+      internalID: -4500543867027985455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_7
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 1386
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abe3ac1335226f30800000000000000
+      internalID: 4567253873561168809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_8
+      rect:
+        serializedVersion: 2
+        x: 2174
+        y: 1387
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d89897e96ec31530800000000000000
+      internalID: 3824627462820108501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_9
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 1323
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c79c0a921a33e20800000000000000
+      internalID: 3329181749720218714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 1324
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b775172397050190800000000000000
+      internalID: -7996977234729142349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_11
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1324
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7cc732879ec2150800000000000000
+      internalID: 5849306718248159189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_12
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1323
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f33c098b1ed4d80800000000000000
+      internalID: -8264701558336045172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_13
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1323
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108e6bd7ab11013a0800000000000000
+      internalID: -6696833153229199359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_14
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1323
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e538e78d33b449e30800000000000000
+      internalID: 4509311812952294238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_15
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 1323
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e1026b2b5dca290800000000000000
+      internalID: -7877686684641386916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_16
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 1324
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846a933bbb466dcc0800000000000000
+      internalID: -3686648487627610552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_17
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 1323
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c348853958a3e0800000000000000
+      internalID: -2042284344558239103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_18
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 1324
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6885e0a62e879550800000000000000
+      internalID: 6167554511266482287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_19
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1258
+        width: 78
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad476a6f575fdf10800000000000000
+      internalID: 2296650402300906920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_20
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1259
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b9031e0d6d7bcc0800000000000000
+      internalID: -3695248776614601847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_21
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1259
+        width: 190
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc1ca9939ff05100800000000000000
+      internalID: 94856601578249414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_22
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1218
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ae684e3d545a480800000000000000
+      internalID: -8888621513171342845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_23
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1219
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f88c6e8c8599b20800000000000000
+      internalID: 3141639834956238670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_24
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 1218
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957bd62d3781cdfc0800000000000000
+      internalID: -3468870727251413159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_25
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 1219
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c14ab61a68940f80800000000000000
+      internalID: -8141214644963753529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_26
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 1194
+        width: 63
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87be72afd2c15f70800000000000000
+      internalID: 9174328181690120074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_27
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1282
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ceec86d027eea50800000000000000
+      internalID: 6552299909789183076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_28
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 1218
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91de349eb470a5690800000000000000
+      internalID: -7612764197498917607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_29
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 1281
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464d28bbf27cecd60800000000000000
+      internalID: 7912480603159843940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_30
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1069
+        width: 176
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602bc143929d993e0800000000000000
+      internalID: -2046365784671997434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_31
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1042
+        width: 195
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e98c8c8e23a3b640800000000000000
+      internalID: 5094595023808006631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_32
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1069
+        width: 176
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85baa1c8db92af030800000000000000
+      internalID: 3529179152074320728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_33
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1218
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8411d2aedb48002a0800000000000000
+      internalID: -6773267888352718520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_34
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1218
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599580acb5089d2e0800000000000000
+      internalID: -2100506619471701611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_35
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1219
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde25f87d2af5d430800000000000000
+      internalID: 3807224133221428959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_36
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1218
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a08cd71d8a215600800000000000000
+      internalID: 455191822820212903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_37
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 1218
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eb0e3e3cd62d810800000000000000
+      internalID: 1788612690128715350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_38
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1218
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4f6cb997f8d10a0800000000000000
+      internalID: -6909208500849150814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_39
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1218
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a10d940059f31d0800000000000000
+      internalID: -3368810167778928093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_40
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 1201
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226502537ae1bb430800000000000000
+      internalID: 3799664414116828706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_41
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 1218
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adf84db8347db7b0800000000000000
+      internalID: -5206877807127757399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_42
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1219
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcc3490e5937ed40800000000000000
+      internalID: 5613518536585759959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_43
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 1218
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6240e7956b1054cb0800000000000000
+      internalID: -4880492738488957914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_44
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1219
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a32b3019b86d6d0800000000000000
+      internalID: -2966029849628362082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_45
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 1218
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d790b9994cefb20800000000000000
+      internalID: 3170187351725538560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_46
+      rect:
+        serializedVersion: 2
+        x: 2501
+        y: 1218
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef357550889915160800000000000000
+      internalID: 7012554904276784126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_47
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 1194
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f87ff570d1d588f0800000000000000
+      internalID: -538793887137826570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_48
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1115
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113cf3e130e6a99b0800000000000000
+      internalID: -5072621070607989999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_49
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1114
+        width: 32
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a571f862ac4b78620800000000000000
+      internalID: 2776386475620505434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_50
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1090
+        width: 63
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae36d7dca85cbd2d0800000000000000
+      internalID: -3252789105901345814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_51
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1178
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e94cae1f57d1c80800000000000000
+      internalID: -8350388452188709248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_52
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 1114
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525b0169a991181f0800000000000000
+      internalID: -1044525486839909083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_53
+      rect:
+        serializedVersion: 2
+        x: 2149
+        y: 1114
+        width: 32
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e6090d681b1cb90800000000000000
+      internalID: -7223297134742704557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_54
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 1115
+        width: 22
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074901723675f3ea0800000000000000
+      internalID: -5890893704208542608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_55
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 1115
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20abb0d3a3d32f490800000000000000
+      internalID: -7714035891390662142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_56
+      rect:
+        serializedVersion: 2
+        x: 2782
+        y: 1177
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41acc95a919062fc0800000000000000
+      internalID: -3520116052986115564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_57
+      rect:
+        serializedVersion: 2
+        x: 2834
+        y: 1178
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53526c2c2f783d0800000000000000
+      internalID: -3204325691488913996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_58
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1114
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a8a6766cbce99e0800000000000000
+      internalID: -1612627563553060206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_59
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1114
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348ce97168057f3b0800000000000000
+      internalID: -5478821884820797373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_60
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1115
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de9b0d382d8bc850800000000000000
+      internalID: 6398362899572301520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_61
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 1114
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60955f61bd126ae0800000000000000
+      internalID: -1557649873202474899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_62
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1114
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2060bd784932feb80800000000000000
+      internalID: -8363426862162311678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_63
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 1115
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5751c4566a890d0800000000000000
+      internalID: -3415797363362138719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_64
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1114
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff9e0798af46aad0800000000000000
+      internalID: -2691376141799874565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_65
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 1114
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36adf2c93352e3580800000000000000
+      internalID: -8845591714515133853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_66
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1114
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc8fcf4c50aca600800000000000000
+      internalID: 480935578558237887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_67
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1114
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5970627f52e59ce20800000000000000
+      internalID: 3371329313216792469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_68
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 1115
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671a6210f73f09a70800000000000000
+      internalID: 8831826596079247734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_69
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 1114
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e7bc3d593ed9a20800000000000000
+      internalID: 3070860753579507295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_70
+      rect:
+        serializedVersion: 2
+        x: 2501
+        y: 1115
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb711ae5d2e771ad0800000000000000
+      internalID: -2731575915650672709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_71
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 1115
+        width: 95
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d971d8c73f78700800000000000000
+      internalID: 542669996390063453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_72
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 1114
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d8c219a91b10800800000000000000
+      internalID: 576937504698830148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_73
+      rect:
+        serializedVersion: 2
+        x: 2717
+        y: 1114
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fbb62583504c1d0800000000000000
+      internalID: -3331532084888223856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_74
+      rect:
+        serializedVersion: 2
+        x: 2784
+        y: 1115
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0f9665bcaaf3ed0800000000000000
+      internalID: -2432037483451911975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_75
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 1114
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e045a877073d5630800000000000000
+      internalID: 3917347756110594276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_76
+      rect:
+        serializedVersion: 2
+        x: 2885
+        y: 1115
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa5a5ab8702f46b0800000000000000
+      internalID: -5309989732751877460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_77
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1007
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53277f0e516eac610800000000000000
+      internalID: 1642377995772981813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_78
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 990
+        width: 44
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b2ba292eba8ffa0800000000000000
+      internalID: -5766670333236270223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_79
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1056
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e2f1c0c21d6cfd0800000000000000
+      internalID: -2321938570750775804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_80
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1006
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d74373c6b271ecc0800000000000000
+      internalID: -3683536890923628591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_81
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 1007
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8807ebfd7865bc40800000000000000
+      internalID: 5527439007973574795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_82
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1056
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21cbfa68a2047370800000000000000
+      internalID: 8319277334032793899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_83
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 1006
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adeee3727623f1e0800000000000000
+      internalID: -2165344722821911132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_84
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 1056
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1848876c2e8205880800000000000000
+      internalID: -8624348331956992895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_85
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1006
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9b713e3d9900d10800000000000000
+      internalID: 2089839362427042297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_86
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 1006
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84680eeb2626ae60800000000000000
+      internalID: 7973102160425018507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_87
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 1056
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070a38be179cf10d0800000000000000
+      internalID: -3449817298422751120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_88
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 1006
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec6dfe5043952ac0800000000000000
+      internalID: -3880533599228957458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_89
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1006
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2da42a2ba9a6f00800000000000000
+      internalID: 1110870350117917378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_90
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1006
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eb435ec548d01f0800000000000000
+      internalID: -1077059201354383755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_91
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 1007
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b23cf9eb0235ce0800000000000000
+      internalID: -1417753454595331306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_92
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 1006
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1b750407f604a50800000000000000
+      internalID: 6503320389829505474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_93
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1007
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd6f408486c49e10800000000000000
+      internalID: 2203604390081686974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_94
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1006
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d14d5a1ed148c2e0800000000000000
+      internalID: -2105360403614842409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_95
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1007
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab3525ae3158d680800000000000000
+      internalID: -8730138548157203546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_96
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1006
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61217dea3776159e0800000000000000
+      internalID: -1634411443206548970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_97
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1007
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271001ae356755bf0800000000000000
+      internalID: -336232494387953294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_98
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1007
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419951eb3d18d5ef0800000000000000
+      internalID: -117795268814595820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_99
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1006
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f5643f94da14990800000000000000
+      internalID: -7403445779294691467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_100
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1006
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa9e409e37c6d840800000000000000
+      internalID: 5248601487269862133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_101
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 990
+        width: 43
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba309f6a35cf9fa0800000000000000
+      internalID: -5791693741004670277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_102
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 1007
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f06fd4dcdbde0e20800000000000000
+      internalID: 3318831716929331441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO MERCADOS NUEVO_103
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 1006
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c17fde77f6a6010800000000000000
+      internalID: 1182880413022362711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LOGO MERCADOS NUEVO_0: 1592042914211418156
+      LOGO MERCADOS NUEVO_1: -5769351837983546814
+      LOGO MERCADOS NUEVO_10: -7996977234729142349
+      LOGO MERCADOS NUEVO_100: 5248601487269862133
+      LOGO MERCADOS NUEVO_101: -5791693741004670277
+      LOGO MERCADOS NUEVO_102: 3318831716929331441
+      LOGO MERCADOS NUEVO_103: 1182880413022362711
+      LOGO MERCADOS NUEVO_11: 5849306718248159189
+      LOGO MERCADOS NUEVO_12: -8264701558336045172
+      LOGO MERCADOS NUEVO_13: -6696833153229199359
+      LOGO MERCADOS NUEVO_14: 4509311812952294238
+      LOGO MERCADOS NUEVO_15: -7877686684641386916
+      LOGO MERCADOS NUEVO_16: -3686648487627610552
+      LOGO MERCADOS NUEVO_17: -2042284344558239103
+      LOGO MERCADOS NUEVO_18: 6167554511266482287
+      LOGO MERCADOS NUEVO_19: 2296650402300906920
+      LOGO MERCADOS NUEVO_2: -4868204856001651219
+      LOGO MERCADOS NUEVO_20: -3695248776614601847
+      LOGO MERCADOS NUEVO_21: 94856601578249414
+      LOGO MERCADOS NUEVO_22: -8888621513171342845
+      LOGO MERCADOS NUEVO_23: 3141639834956238670
+      LOGO MERCADOS NUEVO_24: -3468870727251413159
+      LOGO MERCADOS NUEVO_25: -8141214644963753529
+      LOGO MERCADOS NUEVO_26: 9174328181690120074
+      LOGO MERCADOS NUEVO_27: 6552299909789183076
+      LOGO MERCADOS NUEVO_28: -7612764197498917607
+      LOGO MERCADOS NUEVO_29: 7912480603159843940
+      LOGO MERCADOS NUEVO_3: -2295569196744531445
+      LOGO MERCADOS NUEVO_30: -2046365784671997434
+      LOGO MERCADOS NUEVO_31: 5094595023808006631
+      LOGO MERCADOS NUEVO_32: 3529179152074320728
+      LOGO MERCADOS NUEVO_33: -6773267888352718520
+      LOGO MERCADOS NUEVO_34: -2100506619471701611
+      LOGO MERCADOS NUEVO_35: 3807224133221428959
+      LOGO MERCADOS NUEVO_36: 455191822820212903
+      LOGO MERCADOS NUEVO_37: 1788612690128715350
+      LOGO MERCADOS NUEVO_38: -6909208500849150814
+      LOGO MERCADOS NUEVO_39: -3368810167778928093
+      LOGO MERCADOS NUEVO_4: 4406831067925367117
+      LOGO MERCADOS NUEVO_40: 3799664414116828706
+      LOGO MERCADOS NUEVO_41: -5206877807127757399
+      LOGO MERCADOS NUEVO_42: 5613518536585759959
+      LOGO MERCADOS NUEVO_43: -4880492738488957914
+      LOGO MERCADOS NUEVO_44: -2966029849628362082
+      LOGO MERCADOS NUEVO_45: 3170187351725538560
+      LOGO MERCADOS NUEVO_46: 7012554904276784126
+      LOGO MERCADOS NUEVO_47: -538793887137826570
+      LOGO MERCADOS NUEVO_48: -5072621070607989999
+      LOGO MERCADOS NUEVO_49: 2776386475620505434
+      LOGO MERCADOS NUEVO_5: 9160863423933002772
+      LOGO MERCADOS NUEVO_50: -3252789105901345814
+      LOGO MERCADOS NUEVO_51: -8350388452188709248
+      LOGO MERCADOS NUEVO_52: -1044525486839909083
+      LOGO MERCADOS NUEVO_53: -7223297134742704557
+      LOGO MERCADOS NUEVO_54: -5890893704208542608
+      LOGO MERCADOS NUEVO_55: -7714035891390662142
+      LOGO MERCADOS NUEVO_56: -3520116052986115564
+      LOGO MERCADOS NUEVO_57: -3204325691488913996
+      LOGO MERCADOS NUEVO_58: -1612627563553060206
+      LOGO MERCADOS NUEVO_59: -5478821884820797373
+      LOGO MERCADOS NUEVO_6: -4500543867027985455
+      LOGO MERCADOS NUEVO_60: 6398362899572301520
+      LOGO MERCADOS NUEVO_61: -1557649873202474899
+      LOGO MERCADOS NUEVO_62: -8363426862162311678
+      LOGO MERCADOS NUEVO_63: -3415797363362138719
+      LOGO MERCADOS NUEVO_64: -2691376141799874565
+      LOGO MERCADOS NUEVO_65: -8845591714515133853
+      LOGO MERCADOS NUEVO_66: 480935578558237887
+      LOGO MERCADOS NUEVO_67: 3371329313216792469
+      LOGO MERCADOS NUEVO_68: 8831826596079247734
+      LOGO MERCADOS NUEVO_69: 3070860753579507295
+      LOGO MERCADOS NUEVO_7: 4567253873561168809
+      LOGO MERCADOS NUEVO_70: -2731575915650672709
+      LOGO MERCADOS NUEVO_71: 542669996390063453
+      LOGO MERCADOS NUEVO_72: 576937504698830148
+      LOGO MERCADOS NUEVO_73: -3331532084888223856
+      LOGO MERCADOS NUEVO_74: -2432037483451911975
+      LOGO MERCADOS NUEVO_75: 3917347756110594276
+      LOGO MERCADOS NUEVO_76: -5309989732751877460
+      LOGO MERCADOS NUEVO_77: 1642377995772981813
+      LOGO MERCADOS NUEVO_78: -5766670333236270223
+      LOGO MERCADOS NUEVO_79: -2321938570750775804
+      LOGO MERCADOS NUEVO_8: 3824627462820108501
+      LOGO MERCADOS NUEVO_80: -3683536890923628591
+      LOGO MERCADOS NUEVO_81: 5527439007973574795
+      LOGO MERCADOS NUEVO_82: 8319277334032793899
+      LOGO MERCADOS NUEVO_83: -2165344722821911132
+      LOGO MERCADOS NUEVO_84: -8624348331956992895
+      LOGO MERCADOS NUEVO_85: 2089839362427042297
+      LOGO MERCADOS NUEVO_86: 7973102160425018507
+      LOGO MERCADOS NUEVO_87: -3449817298422751120
+      LOGO MERCADOS NUEVO_88: -3880533599228957458
+      LOGO MERCADOS NUEVO_89: 1110870350117917378
+      LOGO MERCADOS NUEVO_9: 3329181749720218714
+      LOGO MERCADOS NUEVO_90: -1077059201354383755
+      LOGO MERCADOS NUEVO_91: -1417753454595331306
+      LOGO MERCADOS NUEVO_92: 6503320389829505474
+      LOGO MERCADOS NUEVO_93: 2203604390081686974
+      LOGO MERCADOS NUEVO_94: -2105360403614842409
+      LOGO MERCADOS NUEVO_95: -8730138548157203546
+      LOGO MERCADOS NUEVO_96: -1634411443206548970
+      LOGO MERCADOS NUEVO_97: -336232494387953294
+      LOGO MERCADOS NUEVO_98: -117795268814595820
+      LOGO MERCADOS NUEVO_99: -7403445779294691467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
