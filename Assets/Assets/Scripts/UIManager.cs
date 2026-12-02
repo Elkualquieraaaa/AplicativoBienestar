@@ -35,6 +35,7 @@ public class UIManager : MonoBehaviour
     void Start()
     {
         DocumentoCargado += () => SpawnSolicitudes(PanelInicio.Content,PrefabSolicitud);
+        DocumentoCargado += () => ModificarTextosInicio();
     }
 
     // Update is called once per frame
@@ -71,5 +72,10 @@ public class UIManager : MonoBehaviour
         {
             SolicitudesInstanciadas[i].SetActive(false);
         }
+    }
+
+    public void ModificarTextosInicio()
+    {
+        PanelInicio.ModificarTextos(organizer.InformationDictionary1.Count.ToString(), organizer.CountPendings().ToString(), "0");
     }
 }

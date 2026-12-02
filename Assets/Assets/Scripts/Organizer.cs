@@ -109,6 +109,81 @@ public class Organizer : MonoBehaviour
         CheckListDictionary1.Add(IdNum,clase);
     }
 
+    public int CountPendings()
+    {
+        int Num = 0;
+
+        foreach (var item in CheckListDictionary)
+        {
+            if (VerifyPendings(item.Value))
+            {
+                Num++;
+            }
+        }
+
+        return Num;
+    }
+
+    public bool VerifyPendings(CheckListClass checklist)
+    {
+        if (checklist.Discapacidad.Entregado == true && checklist.Discapacidad.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Comunidades.Entregado == true && checklist.Comunidades.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Campesino.Entregado == true && checklist.Campesino.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.MadrePadre.Entregado == true && checklist.MadrePadre.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.ConflictoArmado.Entregado == true && checklist.ConflictoArmado.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Embarazo.Entregado == true && checklist.Embarazo.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Violecia.Entregado == true && checklist.Violecia.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.SisbenA.Entregado == true && checklist.SisbenA.Status == Status.SinRevisar || checklist.SisbenB.Entregado == true && checklist.SisbenB.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Desplazamiento.Entregado == true && checklist.Desplazamiento.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Representante.Entregado == true && checklist.Representante.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        if (checklist.Semillero.Entregado == true && checklist.Semillero.Status == Status.SinRevisar)
+        {
+            return true;
+        }
+
+        return false;
+    }
+
     public InformationClass ProvideInformation(string IdNum)
     {
         if (InformationDictionary1.ContainsKey(IdNum))
