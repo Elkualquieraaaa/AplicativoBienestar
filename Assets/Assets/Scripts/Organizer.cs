@@ -8,10 +8,13 @@ public class Organizer : MonoBehaviour
     [SerializeField] Dictionary<string, InformationClass> InformationDictionary;
     [SerializeField] Dictionary<string, CheckListClass> CheckListDictionary;
 
+    public Dictionary<string, InformationClass> InformationDictionary1 { get => InformationDictionary; set => InformationDictionary = value; }
+    public Dictionary<string, CheckListClass> CheckListDictionary1 { get => CheckListDictionary; set => CheckListDictionary = value; }
+
     void Start()
     {
-        InformationDictionary = new Dictionary<string, InformationClass>();
-        CheckListDictionary = new Dictionary<string, CheckListClass>();
+        InformationDictionary1 = new Dictionary<string, InformationClass>();
+        CheckListDictionary1 = new Dictionary<string, CheckListClass>();
     }
 
     void Update()
@@ -21,9 +24,9 @@ public class Organizer : MonoBehaviour
 
     public void AddInformation(string IdNum, InformationClass Content)
     {
-        if (!InformationDictionary.ContainsKey(IdNum))
+        if (!InformationDictionary1.ContainsKey(IdNum))
         {
-            InformationDictionary.Add(IdNum, Content);
+            InformationDictionary1.Add(IdNum, Content);
             AddCheckLists(IdNum, Content);
         }
         else
@@ -103,14 +106,14 @@ public class Organizer : MonoBehaviour
             clase.Semillero.Status = Status.SinRevisar;
         }
 
-        CheckListDictionary.Add(IdNum,clase);
+        CheckListDictionary1.Add(IdNum,clase);
     }
 
     public InformationClass ProvideInformation(string IdNum)
     {
-        if (InformationDictionary.ContainsKey(IdNum))
+        if (InformationDictionary1.ContainsKey(IdNum))
         {
-            return InformationDictionary[IdNum];
+            return InformationDictionary1[IdNum];
         }
         else
         {
@@ -120,9 +123,9 @@ public class Organizer : MonoBehaviour
 
     public CheckListClass ProvideCheckList(string IdNum)
     {
-        if (CheckListDictionary.ContainsKey(IdNum))
+        if (CheckListDictionary1.ContainsKey(IdNum))
         {
-            return CheckListDictionary[IdNum];
+            return CheckListDictionary1[IdNum];
         }
         else
         {
