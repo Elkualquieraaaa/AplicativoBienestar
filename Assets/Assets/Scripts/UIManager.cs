@@ -36,6 +36,7 @@ public class UIManager : MonoBehaviour
     {
         DocumentoCargado += () => SpawnSolicitudes(PanelInicio.Content,PrefabSolicitud);
         DocumentoCargado += () => ModificarTextosInicio();
+        DocumentoCargado += ShowSolicitudes;
     }
 
     // Update is called once per frame
@@ -48,8 +49,9 @@ public class UIManager : MonoBehaviour
     {
         for (int i = 0; i < organizer.InformationDictionary1.Count; i++)
         {
-            SolicitudesInstanciadas.Add(Instantiate(Prefab, Content.transform));
-            SolicitudesInstanciadas[i].SetActive(false);
+            GameObject NewObj = Instantiate(Prefab, Content.transform);
+            NewObj.SetActive(false);
+            SolicitudesInstanciadas.Add(NewObj);
         }
     }
 
@@ -57,7 +59,7 @@ public class UIManager : MonoBehaviour
     {
         foreach (var item in organizer.InformationDictionary1)
         {
-            GameObject SearchedButtom = SolicitudesInstanciadas.Find(item => item.activeSelf == false);
+            GameObject SearchedButtom = SolicitudesInstanciadas.Find(iten => iten.activeSelf == false);
             SearchedButtom.SetActive(true);
             if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
             {
