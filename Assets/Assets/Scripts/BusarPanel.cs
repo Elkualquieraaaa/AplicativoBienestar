@@ -4,6 +4,7 @@ public class BusarPanel : MonoBehaviour
 {
     public GameObject Content;
     public TMP_InputField inputField;
+    public GameObject textoSinresultados;
 
     void Start()
     {

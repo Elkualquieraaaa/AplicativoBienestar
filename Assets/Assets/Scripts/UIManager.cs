@@ -17,7 +17,7 @@ public class UIManager : MonoBehaviour
 
     public Organizer organizer;
 
-    List<GameObject> SolicitudesInstanciadasInicio = new List<GameObject>();
+    public List<GameObject> SolicitudesInstanciadasInicio = new List<GameObject>();
 
     List<GameObject> SolicitudesInstanciadasPendientes = new List<GameObject>();
 
@@ -66,6 +66,8 @@ public class UIManager : MonoBehaviour
 
         PanelInformacion.gameObject.SetActive(false);
 
+        PanelBusqueda.textoSinresultados.SetActive(false);
+
         PanelInicio.gameObject.SetActive(true);
 
         ShowSolicitudes();
@@ -78,9 +80,11 @@ public class UIManager : MonoBehaviour
         PanelInicio.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
 
+
         PanelInformacion.gameObject.SetActive(false);
 
         PanelBusqueda.gameObject.SetActive(true);
+
     }
     public void ActivarPendientes()
     {
@@ -91,6 +95,8 @@ public class UIManager : MonoBehaviour
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
 
         PanelInformacion.gameObject.SetActive(false);
+
+        PanelBusqueda.textoSinresultados.SetActive(false);
 
         PanelPendientes.gameObject.SetActive(true);
 
@@ -110,6 +116,8 @@ public class UIManager : MonoBehaviour
         PanelPendientes.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasPendientes);
 
+        PanelBusqueda.textoSinresultados.SetActive(false);
+
         PanelInformacion.CambiarTextos(num, organizer.InformationDictionary1[num], organizer.CheckListDictionary1[num]);
 
         PanelInformacion.gameObject.SetActive(true);
@@ -117,19 +125,28 @@ public class UIManager : MonoBehaviour
 
     public void SpawnSolicitudes(GameObject ContentInicio, GameObject ContentPendientes, GameObject ContentBuscar, GameObject Prefab)
     {
-        for (int i = 0; i < organizer.InformationDictionary1.Count; i++)
+        DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
+
+        DesactivarSolicitudes(SolicitudesInstanciadasInicio);
+
+        DesactivarSolicitudes(SolicitudesInstanciadasPendientes);
+
+        if (SolicitudesInstanciadasInicio.Count == 0 || SolicitudesInstanciadasInicio.Count < organizer.InformationDictionary1.Count)
         {
-            GameObject NewObj = Instantiate(Prefab, ContentInicio.transform);
-            NewObj.SetActive(false);
-            SolicitudesInstanciadasInicio.Add(NewObj);
+            for (int i = 0; i < organizer.InformationDictionary1.Count; i++)
+            {
+                GameObject NewObj = Instantiate(Prefab, ContentInicio.transform);
+                NewObj.SetActive(false);
+                SolicitudesInstanciadasInicio.Add(NewObj);
 
-            GameObject NewObj1 = Instantiate(Prefab, ContentPendientes.transform);
-            NewObj1.SetActive(false);
-            SolicitudesInstanciadasPendientes.Add(NewObj1);
+                GameObject NewObj1 = Instantiate(Prefab, ContentPendientes.transform);
+                NewObj1.SetActive(false);
+                SolicitudesInstanciadasPendientes.Add(NewObj1);
 
-            GameObject NewObj2 = Instantiate(Prefab, ContentBuscar.transform);
-            NewObj2.SetActive(false);
-            SolicitudesInstanciadasBuscar.Add(NewObj2);
+                GameObject NewObj2 = Instantiate(Prefab, ContentBuscar.transform);
+                NewObj2.SetActive(false);
+                SolicitudesInstanciadasBuscar.Add(NewObj2);
+            }
         }
     }
 
@@ -158,6 +175,8 @@ public class UIManager : MonoBehaviour
     {
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
 
+        PanelBusqueda.textoSinresultados.SetActive(false);
+
         string Temporal = PanelBusqueda.inputField.text;
         InformationClass info = organizer.ProvideInformation(PanelBusqueda.inputField.text);
 
@@ -179,7 +198,7 @@ public class UIManager : MonoBehaviour
         }
         else
         {
-            Debug.Log("No se encontraron resultados");
+            PanelBusqueda.textoSinresultados.SetActive(true);
         }
     }
 
