@@ -9,12 +9,21 @@ using UnityEngine;
 public class ExcelReader : MonoBehaviour
 {
     public Organizer Organizer;
+
+    private void Awake()
+    {
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = 30;
+    }
     void Start()
     {
     }
 
     void ReadExcelFile(string ruta)
     {
+
+        System.Text.Encoding.RegisterProvider(System.Text.CodePagesEncodingProvider.Instance);
+
         using (FileStream stream = File.Open(ruta, FileMode.Open, FileAccess.Read, FileShare.ReadWrite))
         {
             using (IExcelDataReader reader = ExcelReaderFactory.CreateReader(stream))
