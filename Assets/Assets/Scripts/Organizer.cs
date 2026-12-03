@@ -29,10 +29,10 @@ public class Organizer : MonoBehaviour
             InformationDictionary1.Add(IdNum, Content);
             AddCheckLists(IdNum, Content);
         }
-        else
-        {
-            Debug.LogError("Los datos ya estan digitados");
-        }
+        //else
+        //{
+        //    Debug.LogError("Los datos ya estan digitados");
+        //}
     }
 
     public void AddCheckLists(string IdNum, InformationClass Content)
@@ -206,6 +206,21 @@ public class Organizer : MonoBehaviour
         {
             return null;
         }
+    }
+
+    public List<string> ProvidePending()
+    {
+        List<string> PendingsKeys = new ();
+
+        foreach (var item in CheckListDictionary1)
+        {
+            if (VerifyPendings(item.Value))
+            {
+                PendingsKeys.Add(item.Key);
+            }
+        }
+
+        return PendingsKeys;
     }
 
     public InformationClass CreateIC(DataTable Tabla, int ActualRow)

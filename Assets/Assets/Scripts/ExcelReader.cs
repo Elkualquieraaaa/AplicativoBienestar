@@ -32,6 +32,13 @@ public class ExcelReader : MonoBehaviour
                 Debug.Log($"Pestaña: {tabla.TableName} | Total filas: {tabla.Rows.Count}");
 
 
+                if (!CheckFile(tabla))
+                {
+                    Debug.Log("El archivo no coincide con la plantilla solicitada");
+                    StartCoroutine(UIManager.Instancia.ActivarAdvertencia());
+                    return;
+                }
+
                 if (tabla.Rows.Count > 0)
                 {
 
@@ -62,6 +69,42 @@ public class ExcelReader : MonoBehaviour
             Debug.Log("Archivo seleccionado: " + rutaElegida);
             ReadExcelFile(rutaElegida);
         }
+    }
+
+    public bool CheckFile(DataTable tabla)
+    {
+
+        int columnasEsperadas = 35;
+        if (tabla == null || tabla.Columns.Count < columnasEsperadas)
+        {
+            return false;
+        }
+
+        if (tabla.Rows.Count == 0)
+        {
+            return false;
+        }
+
+        string[] titulosEsperados = {
+        "Marca temporal",
+        "Nombre  y Apellidos completo ",
+        "Tipo de documento",
+        "Numero de documento",
+        "Fecha de Nacimiento",
+        "Fecha Expedición del Documento"
+    };
+
+        for (int i = 0; i < titulosEsperados.Length; i++)
+        {
+            string tituloActual = tabla.Columns[i].ColumnName.Trim();
+
+            if (!string.Equals(tituloActual, titulosEsperados[i].Trim(), System.StringComparison.OrdinalIgnoreCase))
+            {
+                return false;
+            }
+        }
+
+        return true;
     }
 
 
