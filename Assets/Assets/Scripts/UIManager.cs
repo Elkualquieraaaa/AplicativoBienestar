@@ -177,8 +177,8 @@ public class UIManager : MonoBehaviour
 
         PanelBusqueda.textoSinresultados.SetActive(false);
 
-        string Temporal = PanelBusqueda.inputField.text;
-        InformationClass info = organizer.ProvideInformation(PanelBusqueda.inputField.text);
+        string Temporal = PanelBusqueda.inputField.text.Trim();
+        InformationClass info = organizer.ProvideInformation(Temporal);
 
         if (info != null)
         {
