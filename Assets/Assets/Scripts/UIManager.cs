@@ -15,6 +15,8 @@ public class UIManager : MonoBehaviour
 
     public GameObject PrefabSolicitud;
 
+    public GameObject PrefabRequirement;
+
     public Organizer organizer;
 
     public List<GameObject> SolicitudesInstanciadasInicio = new List<GameObject>();
@@ -22,6 +24,8 @@ public class UIManager : MonoBehaviour
     List<GameObject> SolicitudesInstanciadasPendientes = new List<GameObject>();
 
     List<GameObject> SolicitudesInstanciadasBuscar = new List<GameObject>();
+
+    List<GameObject> RequerimientosInstanciados = new();
 
 
     public static UIManager Instancia;
@@ -47,7 +51,6 @@ public class UIManager : MonoBehaviour
         DocumentoCargado += () => ModificarTextosInicio();
         DocumentoCargado += ShowSolicitudes;
         DocumentoCargado += ShowPendientes;
-
     }
 
     // Update is called once per frame
@@ -63,6 +66,8 @@ public class UIManager : MonoBehaviour
 
         PanelBusqueda.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
+
+        DesactivarSolicitudes(RequerimientosInstanciados);
 
         PanelInformacion.gameObject.SetActive(false);
 
@@ -80,6 +85,8 @@ public class UIManager : MonoBehaviour
         PanelInicio.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
 
+        DesactivarSolicitudes(RequerimientosInstanciados);
+
 
         PanelInformacion.gameObject.SetActive(false);
 
@@ -93,6 +100,8 @@ public class UIManager : MonoBehaviour
 
         PanelBusqueda.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
+
+        DesactivarSolicitudes(RequerimientosInstanciados);
 
         PanelInformacion.gameObject.SetActive(false);
 
@@ -118,6 +127,8 @@ public class UIManager : MonoBehaviour
 
         PanelBusqueda.textoSinresultados.SetActive(false);
 
+        ShowRequirements(num);
+
         PanelInformacion.CambiarTextos(num, organizer.InformationDictionary1[num], organizer.CheckListDictionary1[num]);
 
         PanelInformacion.gameObject.SetActive(true);
@@ -130,6 +141,8 @@ public class UIManager : MonoBehaviour
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
 
         DesactivarSolicitudes(SolicitudesInstanciadasPendientes);
+
+        DesactivarSolicitudes(RequerimientosInstanciados);
 
         if (SolicitudesInstanciadasInicio.Count == 0 || SolicitudesInstanciadasInicio.Count < organizer.InformationDictionary1.Count)
         {
@@ -148,6 +161,18 @@ public class UIManager : MonoBehaviour
                 SolicitudesInstanciadasBuscar.Add(NewObj2);
             }
         }
+
+        SpawnRequirements(PanelInformacion.ContentRequirements,PrefabRequirement);
+    }
+
+    public void SpawnRequirements(GameObject ContentInformationpanel, GameObject Prefab)
+    {
+        for (int i = 0; i < 15; i++)
+        {
+            GameObject NewObj = Instantiate(Prefab, ContentInformationpanel.transform);
+            NewObj.SetActive(false);
+            RequerimientosInstanciados.Add(NewObj);
+        }
     }
 
     public void ShowSolicitudes()
@@ -158,6 +183,9 @@ public class UIManager : MonoBehaviour
             {
                 GameObject SearchedButtom = SolicitudesInstanciadasInicio.Find(iten => iten.activeSelf == false);
                 SearchedButtom.SetActive(true);
+
+
+
                 if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
                 {
                     Slot.ModificarTextos("PTS: " + organizer.CheckListDictionary1[item.Key].TotalValue.ToString(), item.Key, item.Value.NombreCompleto, organizer.VerifyPendings(organizer.CheckListDictionary1[item.Key]));
@@ -206,7 +234,7 @@ public class UIManager : MonoBehaviour
     {
         if (PanelPendientes.gameObject.activeSelf == true)
         {
-            foreach (var item in organizer.ProvidePending())
+            foreach (var item in organizer.ProvidePendingApplications())
             {
                 InformationClass temporalInformation = organizer.ProvideInformation(item);
 
@@ -222,6 +250,29 @@ public class UIManager : MonoBehaviour
                     ActivarInformacion(item);
                 });
             }
+        }
+    }
+
+    public void ShowRequirements(string key)
+    {
+        List<Requirement> List = organizer.ProvideRequirementsList(key);
+
+        for (int i = 0; i < List.Count; i++)
+        {
+            GameObject SearchedButtom = RequerimientosInstanciados.Find(iten => iten.activeSelf == false);
+            SearchedButtom.SetActive(true);
+            if (SearchedButtom.TryGetComponent(out RequirementUIControl Slot))
+            {
+                Slot.ChangeText(List[i].TituloDelRequerimiento);
+            }
+            Slot.dropdown.value = organizer.ReturnOpcion(List[i].Status);
+            Slot.dropdown.onValueChanged.RemoveAllListeners();
+            Slot.dropdown.onValueChanged.AddListener((Num) =>
+            {
+                organizer.ActualizeRequirement(key,Slot.text.text,organizer.ReturnNewStatus(Num));
+                organizer.ActualizeScore(key);
+                PanelInformacion.CambiarTextos(key, organizer.InformationDictionary1[key], organizer.CheckListDictionary1[key]);
+            });
         }
     }
 

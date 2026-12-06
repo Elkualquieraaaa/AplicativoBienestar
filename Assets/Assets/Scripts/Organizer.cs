@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Data;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Organizer : MonoBehaviour
 {
@@ -208,7 +209,7 @@ public class Organizer : MonoBehaviour
         }
     }
 
-    public List<string> ProvidePending()
+    public List<string> ProvidePendingApplications()
     {
         List<string> PendingsKeys = new ();
 
@@ -264,5 +265,199 @@ public class Organizer : MonoBehaviour
         Content.CertificadoCuenta = Tabla.Rows[ActualRow][35].ToString();
 
         return Content;
+    }
+
+    public List<Requirement> ProvideRequirementsList(string key)
+    {
+        List<Requirement> requirements = new();
+
+
+        CheckListClass Temporal = ProvideCheckList(key);
+
+        if (Temporal.Discapacidad.Entregado == true)
+        {
+            requirements.Add(Temporal.Discapacidad);
+        }
+
+        if (Temporal.Comunidades.Entregado == true)
+        {
+            requirements.Add(Temporal.Comunidades);
+        }
+
+        if (Temporal.Campesino.Entregado == true)
+        {
+            requirements.Add(Temporal.Campesino);
+        }
+
+        if (Temporal.MadrePadre.Entregado == true)
+        {
+            requirements.Add(Temporal.MadrePadre);
+        }
+
+        if (Temporal.ConflictoArmado.Entregado == true)
+        {
+            requirements.Add(Temporal.ConflictoArmado);
+        }
+
+        if (Temporal.Embarazo.Entregado == true)
+        {
+            requirements.Add(Temporal.Embarazo);
+        }
+
+        if (Temporal.Violecia.Entregado == true)
+        {
+            requirements.Add(Temporal.Violecia);
+        }
+
+        if (Temporal.SisbenA.Entregado == true|| Temporal.SisbenB.Entregado == true)
+        {
+            requirements.Add(Temporal.SisbenA);
+            requirements.Add(Temporal.SisbenB);
+        }
+
+        if (Temporal.Desplazamiento.Entregado == true)
+        {
+            requirements.Add(Temporal.Desplazamiento);
+        }
+
+        if (Temporal.Representante.Entregado == true)
+        {
+            requirements.Add(Temporal.Representante);
+        }
+
+        if (Temporal.Semillero.Entregado == true)
+        {
+            requirements.Add(Temporal.Semillero);
+        }
+
+        return requirements;
+    }
+
+    public int ProvideScore(string key)
+    {
+        int TotalScore = 0;
+
+        List<Requirement>  list = ProvideRequirementsList(key);
+
+        foreach (var item in list)
+        {
+            if (item.Status == Status.Valido)
+            {
+                TotalScore += item.Value;
+            }
+        }
+
+        return TotalScore;
+    }
+
+    public void ActualizeRequirement(string Key, string requirement, Status status)
+    {
+        CheckListClass Temporal = ProvideCheckList(Key);
+
+        if (Temporal.Discapacidad.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Discapacidad.Status = status;
+        }
+
+        if (Temporal.Comunidades.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Comunidades.Status = status;
+        }
+
+        if (Temporal.Campesino.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Campesino.Status = status;
+        }
+
+        if (Temporal.MadrePadre.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].MadrePadre.Status = status;
+        }
+
+        if (Temporal.ConflictoArmado.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].MadrePadre.Status = status;
+        }
+
+        if (Temporal.Embarazo.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Embarazo.Status = status;
+        }
+
+        if (Temporal.Violecia.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Violecia.Status = status;
+        }
+
+        if (Temporal.SisbenA.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].SisbenA.Status = status;
+        }
+
+        if (Temporal.SisbenB.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].SisbenB.Status = status;
+        }
+
+        if (Temporal.Desplazamiento.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Desplazamiento.Status = status;
+        }
+
+        if (Temporal.Representante.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Representante.Status = status;
+        }
+
+        if (Temporal.Semillero.TituloDelRequerimiento == requirement)
+        {
+            CheckListDictionary[Key].Semillero.Status = status;
+        }
+    }
+
+    public void ActualizeScore(string key)
+    {
+        CheckListDictionary[key].TotalValue = ProvideScore(key);
+
+    }
+
+    public Status ReturnNewStatus(int num)
+    {
+        Status newStatus;
+
+        if (num == 0)
+        {
+            newStatus = Status.SinRevisar;
+        }
+        else if (num == 1)
+        {
+            newStatus = Status.Valido;
+        }
+        else
+        {
+            newStatus = Status.NoValido;
+        }
+
+        return newStatus;
+    }
+
+    public int ReturnOpcion(Status status)
+    {
+        int num;
+
+        if (status == Status.SinRevisar)
+        {
+            num = 0;
+        }
+        else if (status == Status.Valido)
+        {
+            num = 1;
+        }
+        else
+        {
+            num = 2;
+        }
+
+        return num;
     }
 }

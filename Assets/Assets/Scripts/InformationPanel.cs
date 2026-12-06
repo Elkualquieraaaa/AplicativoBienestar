@@ -11,6 +11,8 @@ public class InformationPanel : MonoBehaviour
     public TextMeshProUGUI Correo;
     public TextMeshProUGUI Puntaje;
 
+    public GameObject ContentRequirements;
+
     void Start()
     {
         
