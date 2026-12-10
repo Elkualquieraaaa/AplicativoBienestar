@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Data;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -20,7 +21,7 @@ public class Organizer : MonoBehaviour
 
     void Update()
     {
-        
+
     }
 
     public void AddInformation(string IdNum, InformationClass Content)
@@ -107,7 +108,7 @@ public class Organizer : MonoBehaviour
             clase.Semillero.Status = Status.SinRevisar;
         }
 
-        CheckListDictionary1.Add(IdNum,clase);
+        CheckListDictionary1.Add(IdNum, clase);
     }
 
     public int CountPendings()
@@ -117,6 +118,21 @@ public class Organizer : MonoBehaviour
         foreach (var item in CheckListDictionary)
         {
             if (VerifyPendings(item.Value))
+            {
+                Num++;
+            }
+        }
+
+        return Num;
+    }
+
+    public int CountNewReleases()
+    {
+        int Num = 0;
+
+        foreach (var item in InformationDictionary)
+        {
+            if (item.Value.Novedad.novedad != Novedad.Ninguna)
             {
                 Num++;
             }
@@ -211,7 +227,7 @@ public class Organizer : MonoBehaviour
 
     public List<string> ProvidePendingApplications()
     {
-        List<string> PendingsKeys = new ();
+        List<string> PendingsKeys = new();
 
         foreach (var item in CheckListDictionary1)
         {
@@ -309,7 +325,7 @@ public class Organizer : MonoBehaviour
             requirements.Add(Temporal.Violecia);
         }
 
-        if (Temporal.SisbenA.Entregado == true|| Temporal.SisbenB.Entregado == true)
+        if (Temporal.SisbenA.Entregado == true || Temporal.SisbenB.Entregado == true)
         {
             requirements.Add(Temporal.SisbenA);
             requirements.Add(Temporal.SisbenB);
@@ -337,7 +353,7 @@ public class Organizer : MonoBehaviour
     {
         int TotalScore = 0;
 
-        List<Requirement>  list = ProvideRequirementsList(key);
+        List<Requirement> list = ProvideRequirementsList(key);
 
         foreach (var item in list)
         {
@@ -348,6 +364,20 @@ public class Organizer : MonoBehaviour
         }
 
         return TotalScore;
+    }
+
+    public List<string> FilterByNewRelease(Novedad novedad)
+    {
+        List<string> keys = new();
+
+        foreach (var item in InformationDictionary)
+        {
+            if (item.Value.Novedad.novedad == novedad)
+            {
+                keys.Add(item.Key);
+            }
+        }
+        return keys;
     }
 
     public void ActualizeRequirement(string Key, string requirement, Status status)
@@ -376,7 +406,7 @@ public class Organizer : MonoBehaviour
 
         if (Temporal.ConflictoArmado.TituloDelRequerimiento == requirement)
         {
-            CheckListDictionary[Key].MadrePadre.Status = status;
+            CheckListDictionary[Key].ConflictoArmado.Status = status;
         }
 
         if (Temporal.Embarazo.TituloDelRequerimiento == requirement)
@@ -415,10 +445,25 @@ public class Organizer : MonoBehaviour
         }
     }
 
+    public void ActualizeNovedad(string key, Novedad novedad, string Especificacion)
+    {
+        Novedades nov = new();
+
+        nov.novedad = novedad;
+
+        if (!string.IsNullOrWhiteSpace(Especificacion))
+        {
+            nov.Especificacion = Especificacion;
+        }
+
+        Debug.Log("se guardo: " + Especificacion);
+
+        InformationDictionary[key].Novedad = nov;
+    }
+
     public void ActualizeScore(string key)
     {
         CheckListDictionary[key].TotalValue = ProvideScore(key);
-
     }
 
     public Status ReturnNewStatus(int num)
@@ -459,5 +504,13 @@ public class Organizer : MonoBehaviour
         }
 
         return num;
+    }
+
+    public List<string> OrganizeByPoints()
+    {
+        return CheckListDictionary
+    .OrderByDescending(item => item.Value.TotalValue)
+    .Select(item => item.Key)
+    .ToList();
     }
 }

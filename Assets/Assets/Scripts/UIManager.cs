@@ -1,7 +1,8 @@
-using UnityEngine;
-using System.Collections.Generic;
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
+using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class UIManager : MonoBehaviour
 {
@@ -10,6 +11,7 @@ public class UIManager : MonoBehaviour
     public PendientesPanel PanelPendientes;
     public InformationPanel PanelInformacion;
     public GameObject PanelExporte;
+    public NovedadPanel PanelNovedades;
 
     public GameObject PanelAdvertencia;
 
@@ -48,7 +50,7 @@ public class UIManager : MonoBehaviour
     void Start()
     {
         DocumentoCargado += () => SpawnSolicitudes(PanelInicio.Content, PanelPendientes.Content, PanelBusqueda.Content, PrefabSolicitud);
-        DocumentoCargado += () => ModificarTextosInicio();
+        DocumentoCargado += ActivarInicio;
         DocumentoCargado += ShowSolicitudes;
         DocumentoCargado += ShowPendientes;
     }
@@ -65,6 +67,7 @@ public class UIManager : MonoBehaviour
         DesactivarSolicitudes(SolicitudesInstanciadasPendientes);
 
         PanelBusqueda.gameObject.SetActive(false);
+        PanelBusqueda.ResetSearch();
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
 
         DesactivarSolicitudes(RequerimientosInstanciados);
@@ -72,6 +75,8 @@ public class UIManager : MonoBehaviour
         PanelInformacion.gameObject.SetActive(false);
 
         PanelBusqueda.textoSinresultados.SetActive(false);
+
+        ModificarTextosInicio();
 
         PanelInicio.gameObject.SetActive(true);
 
@@ -99,6 +104,7 @@ public class UIManager : MonoBehaviour
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
 
         PanelBusqueda.gameObject.SetActive(false);
+        PanelBusqueda.ResetSearch();
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
 
         DesactivarSolicitudes(RequerimientosInstanciados);
@@ -116,10 +122,13 @@ public class UIManager : MonoBehaviour
 
     public void ActivarInformacion(string num)
     {
+        PanelInformacion.ButtonNovedad.onClick.RemoveAllListeners();
+
         PanelInicio.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
 
         PanelBusqueda.gameObject.SetActive(false);
+        PanelBusqueda.ResetSearch();
         DesactivarSolicitudes(SolicitudesInstanciadasBuscar);
 
         PanelPendientes.gameObject.SetActive(false);
@@ -131,7 +140,33 @@ public class UIManager : MonoBehaviour
 
         PanelInformacion.CambiarTextos(num, organizer.InformationDictionary1[num], organizer.CheckListDictionary1[num]);
 
+        PanelInformacion.ButtonNovedad.onClick.AddListener(() =>
+        {
+            PanelNovedades.ActualizarPanel(organizer.InformationDictionary1[num].Novedad.novedad, organizer.InformationDictionary1[num].Novedad.Especificacion);
+            ActivarNovedad(num);
+        });
+
         PanelInformacion.gameObject.SetActive(true);
+    }
+
+    public void ActivarNovedad(string num)
+    {
+        PanelNovedades.Save.onClick.RemoveAllListeners();
+
+        PanelNovedades.gameObject.SetActive(true);
+
+        PanelNovedades.Cancel.onClick.AddListener(() =>
+        {
+            PanelNovedades.gameObject.SetActive(false);
+        });
+
+        PanelNovedades.Save.onClick.AddListener(() =>
+        {
+            organizer.ActualizeNovedad(num,PanelNovedades.ReturnOption(),PanelNovedades.Text.text);
+            PanelNovedades.gameObject.SetActive(false);
+        });
+
+
     }
 
     public void SpawnSolicitudes(GameObject ContentInicio, GameObject ContentPendientes, GameObject ContentBuscar, GameObject Prefab)
@@ -177,22 +212,22 @@ public class UIManager : MonoBehaviour
 
     public void ShowSolicitudes()
     {
+        List<string> List = organizer.OrganizeByPoints();
+
         if (PanelInicio.gameObject.activeSelf == true)
         {
-            foreach (var item in organizer.InformationDictionary1)
+            foreach (var item in List)
             {
                 GameObject SearchedButtom = SolicitudesInstanciadasInicio.Find(iten => iten.activeSelf == false);
                 SearchedButtom.SetActive(true);
 
-
-
                 if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
                 {
-                    Slot.ModificarTextos("PTS: " + organizer.CheckListDictionary1[item.Key].TotalValue.ToString(), item.Key, item.Value.NombreCompleto, organizer.VerifyPendings(organizer.CheckListDictionary1[item.Key]));
+                    Slot.ModificarTextos("PTS: " + organizer.CheckListDictionary1[item].TotalValue.ToString(), item, organizer.InformationDictionary1[item].NombreCompleto, organizer.VerifyPendings(organizer.CheckListDictionary1[item]));
                     Slot.button.onClick.RemoveAllListeners();
                     Slot.button.onClick.AddListener(() =>
                     {
-                        ActivarInformacion(item.Key);
+                        ActivarInformacion(item);
                     });
                 }
             }
@@ -205,28 +240,58 @@ public class UIManager : MonoBehaviour
 
         PanelBusqueda.textoSinresultados.SetActive(false);
 
-        string Temporal = PanelBusqueda.inputField.text.Trim();
-        InformationClass info = organizer.ProvideInformation(Temporal);
-
-        if (info != null)
+        if (PanelBusqueda.inputField.gameObject.activeSelf == true)
         {
-            Debug.Log("Se encontro 1 resultado");
+            string Temporal = PanelBusqueda.inputField.text.Trim();
+            InformationClass info = organizer.ProvideInformation(Temporal);
 
-            GameObject SearchedButtom = SolicitudesInstanciadasBuscar.Find(iten => iten.activeSelf == false);
-            SearchedButtom.SetActive(true);
-            if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
+            if (info != null)
             {
-                Slot.ModificarTextos("PTS: " + organizer.CheckListDictionary1[Temporal].TotalValue.ToString(), Temporal, info.NombreCompleto, organizer.VerifyPendings(organizer.CheckListDictionary1[Temporal]));
-                Slot.button.onClick.RemoveAllListeners();
-                Slot.button.onClick.AddListener(() =>
+
+                GameObject SearchedButtom = SolicitudesInstanciadasBuscar.Find(iten => iten.activeSelf == false);
+                SearchedButtom.SetActive(true);
+                if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
                 {
-                    ActivarInformacion(Temporal);
-                });
+                    Slot.ModificarTextos("PTS: " + organizer.CheckListDictionary1[Temporal].TotalValue.ToString(), Temporal, info.NombreCompleto, organizer.VerifyPendings(organizer.CheckListDictionary1[Temporal]));
+                    Slot.button.onClick.RemoveAllListeners();
+                    Slot.button.onClick.AddListener(() =>
+                    {
+                        ActivarInformacion(Temporal);
+                    });
+                }
+            }
+            else
+            {
+                PanelBusqueda.textoSinresultados.SetActive(true);
             }
         }
-        else
+        else if(PanelBusqueda.Filtrar.gameObject.activeSelf == true && PanelBusqueda.ReturnOption() != Novedad.Ninguna)
         {
-            PanelBusqueda.textoSinresultados.SetActive(true);
+            List<string> keys = organizer.FilterByNewRelease(PanelBusqueda.ReturnOption());
+            if (keys.Count != 0)
+            {
+                foreach (var key in keys)
+                {
+                    InformationClass clase1 = organizer.InformationDictionary1[key];
+                    CheckListClass clase2 = organizer.CheckListDictionary1[key];
+
+                    GameObject SearchedButtom = SolicitudesInstanciadasBuscar.Find(iten => iten.activeSelf == false);
+                    SearchedButtom.SetActive(true);
+                    if (SearchedButtom.TryGetComponent(out SlotSolicitud Slot))
+                    {
+                        Slot.ModificarTextos("PTS: " + clase2.TotalValue.ToString(), key, clase1.NombreCompleto, organizer.VerifyPendings(clase2));
+                        Slot.button.onClick.RemoveAllListeners();
+                        Slot.button.onClick.AddListener(() =>
+                        {
+                            ActivarInformacion(key);
+                        });
+                    }
+                }
+            }
+            else
+            {
+                PanelBusqueda.textoSinresultados.SetActive(true);
+            }
         }
     }
 
@@ -265,8 +330,8 @@ public class UIManager : MonoBehaviour
             {
                 Slot.ChangeText(List[i].TituloDelRequerimiento);
             }
-            Slot.dropdown.value = organizer.ReturnOpcion(List[i].Status);
             Slot.dropdown.onValueChanged.RemoveAllListeners();
+            Slot.dropdown.value = organizer.ReturnOpcion(List[i].Status);
             Slot.dropdown.onValueChanged.AddListener((Num) =>
             {
                 organizer.ActualizeRequirement(key,Slot.text.text,organizer.ReturnNewStatus(Num));
@@ -286,7 +351,7 @@ public class UIManager : MonoBehaviour
 
     public void ModificarTextosInicio()
     {
-        PanelInicio.ModificarTextos(organizer.InformationDictionary1.Count.ToString(), organizer.CountPendings().ToString(), "0");
+        PanelInicio.ModificarTextos(organizer.InformationDictionary1.Count.ToString(), organizer.CountPendings().ToString(), organizer.CountNewReleases().ToString());
     }
 
     public IEnumerator ActivarAdvertencia()

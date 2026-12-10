@@ -40,16 +40,26 @@ public class InformationClass
     public string NumeroCuenta;
     public string CertificadoCuenta;
 
-    public Novedad novedad = Novedad.Ninguna;
-
     public bool Exportar;
 
+    public Novedades Novedad = new();
+}
 
-    public enum Novedad
-    {
-        Ninguna,
-        Cambiodeficha,
-        Esnuevo
-    }
+public class Novedades
+{
+    public Novedad novedad = Novedad.Ninguna;
+    public string Especificacion;
+}
 
+public enum Novedad
+{
+    Ninguna,
+    Adjudicado,
+    ContratoAprendizaje,
+    Retirado,
+    Cancelado,
+    Duplicado,
+    Practica,
+    Sininfo,
+    NoestaenSofia
 }

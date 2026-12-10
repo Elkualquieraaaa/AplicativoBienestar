@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class InformationPanel : MonoBehaviour
 {
@@ -10,6 +11,8 @@ public class InformationPanel : MonoBehaviour
     public TextMeshProUGUI Telefono;
     public TextMeshProUGUI Correo;
     public TextMeshProUGUI Puntaje;
+
+    public Button ButtonNovedad;
 
     public GameObject ContentRequirements;
 

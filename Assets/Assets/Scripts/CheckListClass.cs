@@ -11,7 +11,7 @@ public class CheckListClass
     public Requirement Comunidades = new Requirement(15, "Pertenece a comunidad NARP, ROM o Pueblos indígenas");
     public Requirement Campesino = new Requirement(15, "Pertenece a poblacion campesino");
     public Requirement MadrePadre = new Requirement(10,"Certificado Madre/padre Cabeza de hogar");
-    public Requirement ConflictoArmado = new Requirement(10, "Red Unidos o Victima del Conflicto Armado.");
+    public Requirement ConflictoArmado = new Requirement(10, "Red Unidos o Victima del Conflicto Armado");
     public Requirement Embarazo = new Requirement(10,"En embarazo o estado de de lactancia");
     public Requirement Violecia = new Requirement(10, "Aprendiz victima de violencia");
     public Requirement SisbenA = new Requirement(10, "Puntaje SISBEN A 1,2,3,4 y 5");
