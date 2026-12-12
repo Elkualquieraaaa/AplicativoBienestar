@@ -10,6 +10,7 @@ public class ExcelReader : MonoBehaviour
 {
     public Organizer Organizer;
 
+
     private void Awake()
     {
         QualitySettings.vSyncCount = 0;
@@ -57,8 +58,10 @@ public class ExcelReader : MonoBehaviour
 
                     }
                 }
-                UIManager.Instancia.DocumentoCargado?.Invoke();
 
+                Organizer.SaveData();
+
+                UIManager.Instancia.DocumentoCargado?.Invoke();
             }
         }
     }

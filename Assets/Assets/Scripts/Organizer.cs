@@ -4,22 +4,33 @@ using System.Data;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.IO;
+using Newtonsoft.Json;
 
 public class Organizer : MonoBehaviour
 {
-    [SerializeField] Dictionary<string, InformationClass> InformationDictionary;
-    [SerializeField] Dictionary<string, CheckListClass> CheckListDictionary;
+    [SerializeField] Dictionary<string, InformationClass> InformationDictionary = new();
+    [SerializeField] Dictionary<string, CheckListClass> CheckListDictionary = new();
 
     public Dictionary<string, InformationClass> InformationDictionary1 { get => InformationDictionary; set => InformationDictionary = value; }
     public Dictionary<string, CheckListClass> CheckListDictionary1 { get => CheckListDictionary; set => CheckListDictionary = value; }
 
-    void Start()
+    string RutaGuardado => Path.Combine(Application.persistentDataPath, "progreso_bienestar.json");
+
+
+    public class Data
     {
-        InformationDictionary1 = new Dictionary<string, InformationClass>();
-        CheckListDictionary1 = new Dictionary<string, CheckListClass>();
+        public Dictionary<string, InformationClass> InformationDictionary = new();
+        public Dictionary<string, CheckListClass> CheckListDictionary = new();
+
+        public Data(Dictionary<string, InformationClass> informationDictionary, Dictionary<string, CheckListClass> checkListDictionary)
+        {
+            InformationDictionary = informationDictionary;
+            CheckListDictionary = checkListDictionary;
+        }
     }
 
-    void Update()
+    void Start()
     {
 
     }
@@ -459,11 +470,15 @@ public class Organizer : MonoBehaviour
         Debug.Log("se guardo: " + Especificacion);
 
         InformationDictionary[key].Novedad = nov;
+
+        SaveData();
     }
 
     public void ActualizeScore(string key)
     {
         CheckListDictionary[key].TotalValue = ProvideScore(key);
+
+        SaveData();
     }
 
     public Status ReturnNewStatus(int num)
@@ -512,5 +527,38 @@ public class Organizer : MonoBehaviour
     .OrderByDescending(item => item.Value.TotalValue)
     .Select(item => item.Key)
     .ToList();
+    }
+
+    public void SaveData()
+    {
+        Data data = new Data(InformationDictionary,CheckListDictionary);
+
+        string json = JsonConvert.SerializeObject(data, Formatting.Indented);
+
+        File.WriteAllText(RutaGuardado,json);
+
+        Debug.Log("Datos Guardados Con exito en "+RutaGuardado);
+    }
+
+    public bool LoadData()
+    {
+        if (!File.Exists(RutaGuardado))
+        {
+            return false;
+        }
+
+        string json = File.ReadAllText(RutaGuardado);
+
+        Data data = JsonConvert.DeserializeObject<Data>(json);
+
+        if (data != null)
+        {
+            InformationDictionary = data.InformationDictionary ?? new Dictionary<string, InformationClass>();
+            CheckListDictionary = data.CheckListDictionary ?? new Dictionary<string, CheckListClass>();
+
+            return true;
+        }
+
+        return false;
     }
 }

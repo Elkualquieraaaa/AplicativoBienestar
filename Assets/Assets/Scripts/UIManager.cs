@@ -46,13 +46,18 @@ public class UIManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
-    }
-    void Start()
-    {
+
         DocumentoCargado += () => SpawnSolicitudes(PanelInicio.Content, PanelPendientes.Content, PanelBusqueda.Content, PrefabSolicitud);
         DocumentoCargado += ActivarInicio;
         DocumentoCargado += ShowSolicitudes;
         DocumentoCargado += ShowPendientes;
+    }
+    void Start()
+    {
+        if (organizer.LoadData())
+        {
+            DocumentoCargado?.Invoke();
+        }
     }
 
     // Update is called once per frame
