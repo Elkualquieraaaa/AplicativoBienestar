@@ -12,6 +12,7 @@ public class UIManager : MonoBehaviour
     public InformationPanel PanelInformacion;
     public GameObject PanelExporte;
     public NovedadPanel PanelNovedades;
+    public MasInfoPanel Masinfopanel;
 
     public GameObject PanelAdvertencia;
 
@@ -123,6 +124,7 @@ public class UIManager : MonoBehaviour
     public void ActivarInformacion(string num)
     {
         PanelInformacion.ButtonNovedad.onClick.RemoveAllListeners();
+        PanelInformacion.MasInfo.onClick.RemoveAllListeners();
 
         PanelInicio.gameObject.SetActive(false);
         DesactivarSolicitudes(SolicitudesInstanciadasInicio);
@@ -144,6 +146,10 @@ public class UIManager : MonoBehaviour
         {
             PanelNovedades.ActualizarPanel(organizer.InformationDictionary1[num].Novedad.novedad, organizer.InformationDictionary1[num].Novedad.Especificacion);
             ActivarNovedad(num);
+        });
+        PanelInformacion.MasInfo.onClick.AddListener(() =>
+        {
+            ActivarMasInfo(num);
         });
 
         PanelInformacion.gameObject.SetActive(true);
@@ -167,6 +173,15 @@ public class UIManager : MonoBehaviour
         });
 
 
+    }
+
+    public void ActivarMasInfo(string num)
+    {
+        InformationClass info = organizer.InformationDictionary1[num];
+
+        Masinfopanel.ModifyTexts(info);
+
+        Masinfopanel.gameObject.SetActive(true);
     }
 
     public void SpawnSolicitudes(GameObject ContentInicio, GameObject ContentPendientes, GameObject ContentBuscar, GameObject Prefab)
@@ -322,8 +337,11 @@ public class UIManager : MonoBehaviour
     {
         List<Requirement> List = organizer.ProvideRequirementsList(key);
 
+
         for (int i = 0; i < List.Count; i++)
         {
+            string link = organizer.ProvideDocumentLink(key, List[i].TituloDelRequerimiento);
+
             GameObject SearchedButtom = RequerimientosInstanciados.Find(iten => iten.activeSelf == false);
             SearchedButtom.SetActive(true);
             if (SearchedButtom.TryGetComponent(out RequirementUIControl Slot))
@@ -331,6 +349,21 @@ public class UIManager : MonoBehaviour
                 Slot.ChangeText(List[i].TituloDelRequerimiento);
             }
             Slot.dropdown.onValueChanged.RemoveAllListeners();
+            Slot.linkbutton.onClick.RemoveAllListeners();
+            if (link != null)
+            {
+                Slot.linkbutton.interactable = true;
+                Slot.linkbutton.onClick.AddListener(() =>
+                {
+                    Debug.Log("esta es la llave " + key);
+
+                    Application.OpenURL(link);
+                });
+            }
+            else
+            {
+                Slot.linkbutton.interactable = false;
+            }
             Slot.dropdown.value = organizer.ReturnOpcion(List[i].Status);
             Slot.dropdown.onValueChanged.AddListener((Num) =>
             {

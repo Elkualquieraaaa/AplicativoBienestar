@@ -13,19 +13,9 @@ public class InformationPanel : MonoBehaviour
     public TextMeshProUGUI Puntaje;
 
     public Button ButtonNovedad;
+    public Button MasInfo;
 
     public GameObject ContentRequirements;
-
-    void Start()
-    {
-        
-    }
-
-
-    void Update()
-    {
-        
-    }
 
     public void CambiarTextos(string Num,InformationClass information,CheckListClass Checklist)
     {

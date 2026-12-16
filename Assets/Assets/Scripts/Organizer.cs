@@ -1,11 +1,12 @@
+using Newtonsoft.Json;
 using System.Collections;
 using System.Collections.Generic;
 using System.Data;
+using System.IO;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.IO;
-using Newtonsoft.Json;
+using UnityEngine.Rendering.Universal;
 
 public class Organizer : MonoBehaviour
 {
@@ -46,6 +47,14 @@ public class Organizer : MonoBehaviour
         //{
         //    Debug.LogError("Los datos ya estan digitados");
         //}
+    }
+
+    string ReadOnlyDate(object celda)
+    {
+        if (celda is System.DateTime fecha)
+            return fecha.ToString("dd/MM/yyyy");
+
+        return celda?.ToString().Trim() ?? "";
     }
 
     public void AddCheckLists(string IdNum, InformationClass Content)
@@ -258,8 +267,8 @@ public class Organizer : MonoBehaviour
         Content.MarcaDeTiempo = Tabla.Rows[ActualRow][0].ToString();
         Content.NombreCompleto = Tabla.Rows[ActualRow][1].ToString();
         Content.TipoDocumento = Tabla.Rows[ActualRow][2].ToString();
-        Content.FechaDeNacimiento = Tabla.Rows[ActualRow][4].ToString();
-        Content.FechaDeExpedicion = Tabla.Rows[ActualRow][5].ToString();
+        Content.FechaDeNacimiento = ReadOnlyDate(Tabla.Rows[ActualRow][4]);
+        Content.FechaDeExpedicion = ReadOnlyDate(Tabla.Rows[ActualRow][5]);
         Content.Genero = Tabla.Rows[ActualRow][6].ToString();
         Content.NumeroDeFicha = Tabla.Rows[ActualRow][7].ToString();
         Content.Modalidad = Tabla.Rows[ActualRow][8].ToString();
@@ -358,6 +367,70 @@ public class Organizer : MonoBehaviour
         }
 
         return requirements;
+    }
+
+    public string ProvideDocumentLink(string key, string requirementtitle)
+    {
+        InformationClass temporalinfo = InformationDictionary[key];
+        CheckListClass temporalchecklist = CheckListDictionary[key];
+
+        if (temporalchecklist.Discapacidad.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoDiscapacidad;
+        }
+
+        if (temporalchecklist.Comunidades.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoComunidades;
+        }
+
+        if (temporalchecklist.Campesino.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoPoblacionCampesino;
+        }
+
+        if (temporalchecklist.MadrePadre.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoMadreoPadre;
+        }
+
+        if (temporalchecklist.ConflictoArmado.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoVDCA;
+        }
+
+        if (temporalchecklist.Embarazo.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.CertificadoEmbarazo;
+        }
+
+        if (temporalchecklist.Violecia.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.VIctimaDeViolecia;
+        }
+
+        if (temporalchecklist.SisbenA.TituloDelRequerimiento == requirementtitle || temporalchecklist.SisbenB.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.PutajeSisben;
+        }
+
+        if (temporalchecklist.Desplazamiento.TituloDelRequerimiento == requirementtitle)
+        {
+            return temporalinfo.Desplazamiento;
+        }
+
+        if (temporalchecklist.Representante.TituloDelRequerimiento == requirementtitle)
+        {
+            return null;
+        }
+
+        if (temporalchecklist.Semillero.TituloDelRequerimiento == requirementtitle)
+        {
+            return null;
+        }
+
+        Debug.LogWarning("El documento pedido no existe");
+        return null;
     }
 
     public int ProvideScore(string key)
@@ -531,13 +604,13 @@ public class Organizer : MonoBehaviour
 
     public void SaveData()
     {
-        Data data = new Data(InformationDictionary,CheckListDictionary);
+        Data data = new Data(InformationDictionary, CheckListDictionary);
 
         string json = JsonConvert.SerializeObject(data, Formatting.Indented);
 
-        File.WriteAllText(RutaGuardado,json);
+        File.WriteAllText(RutaGuardado, json);
 
-        Debug.Log("Datos Guardados Con exito en "+RutaGuardado);
+        Debug.Log("Datos Guardados Con exito en " + RutaGuardado);
     }
 
     public bool LoadData()
